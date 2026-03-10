@@ -1,0 +1,49 @@
+.countries {
+    background: #ff00;
+    padding: 30px 15%;
+}
+
+.countries__container {
+    display: grid;
+    grid-template: 1fr/ repeat(2, 1fr);
+    width: 100%;
+    height: 100%;
+    gap: 30px;
+}
+
+.countries__cards {
+    display: grid;
+    grid-template: repeat(2, 1fr)/ repeat(2, 1fr);
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    gap: 16px;
+}
+
+.countries__card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    gap: 10px;
+    
+}
+
+.countries__card-numbers {
+    color:#034dbd;
+    font-size: 3rem;
+    display: block;
+}
+
+.countries__card-text {
+    color: rgb(105, 105, 105);
+    font-size: 0.8rem;
+}
+
+.countries__image {
+    width: 400px;
+    height: 300px;
+}

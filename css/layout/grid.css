@@ -1,0 +1,12 @@
+/* .layout{
+    display: grid;
+    grid-template: 
+    "hero" 90vh
+    "why" 400px
+    "about" 400px
+    "company" auto
+    "services" auto
+    "Global"350px / 1fr
+    ;
+}
+ */

@@ -1,0 +1,109 @@
+/* reset do css */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+/* 
+Garantir altura mínima */
+html,
+body {
+    height: 100%;
+    font-style: 16px;
+}
+
+/* altura da linha
+se o texto tiver 16px, altura da liha tem 24px */
+body {
+    line-height: 1.5;
+}
+
+img,
+picture,
+video {
+    display: block;
+    max-width: 100%;
+}
+
+/* herdam as formas */
+input,
+button,
+textarea {
+    font: inherit;
+}
+
+/* textos não quebram o layout */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+
+/* body {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(5, 5, 5);
+}
+
+.item {
+    background-color: #f6ff00;
+    border: 1px solid rgb(0, 0, 0);
+} */
+
+/* .layout{
+    display: grid;
+    height: 100%;
+    grid-template-columns: 100px 1fr 200px;
+    grid-template-rows: 200px 1fr 50px;
+    gap: 16px;
+
+}
+
+.footer,
+.header{
+    grid-column: 1/4;
+} */
+/* 
+.layout {
+    display: grid;
+    height: 100%;
+    
+        grid-template-columns: 200px 1fr 300px;
+        grid-template-rows: 100px 1fr 100px;
+        grid-template-areas:
+        "header header header"
+        "sidebar content advert"
+        "footer footer footer"; 
+    
+
+    grid-template:
+        "header header header" 100px
+        "sidebar content advert" 1fr
+        "footer footer footer" 100px / 200px 1fr 200px
+    ;
+}
+
+.header {
+    grid-area: header;
+}
+
+.footer {
+    grid-area: footer;
+} */
+
+
+
+

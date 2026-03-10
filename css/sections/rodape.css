@@ -1,0 +1,94 @@
+.rodape {
+    background: #031f3d;
+    color: white;
+    padding: 60px 10%;
+}
+
+.rodape__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2.5fr 1fr 1fr 2fr; 
+    gap: 40px;
+}
+
+.rodape__logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.rodape__text {
+    color: #9fb0c8;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.rodape__social {
+    display: flex;
+    gap: 15px;
+}
+
+.rodape__social i {
+    border: 1px solid #ffffff33;
+    padding: 8px;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rodape__title {
+    margin-bottom: 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.rodape__links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.rodape__links li {
+    margin-bottom: 12px;
+    color: #9fb0c8;
+    display: flex;
+    align-items: center;
+}
+
+.rodape__links li::before {
+    content: ">";
+    color: #2d6cdf;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.rodape__subscribe-text {
+    color: #9fb0c8;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.rodape__input {
+    display: flex;
+    width: 100%;
+}
+
+.rodape__input input {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    outline: none;
+}
+
+.rodape__input button {
+    width: 50px;
+    background: #2d6cdf;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
