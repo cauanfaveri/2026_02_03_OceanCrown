@@ -1,19 +1,20 @@
 .countries {
     background: #ff00;
-    padding: 30px 15%;
+    padding: 30px 5%;
 }
 
 .countries__container {
     display: grid;
-    grid-template: 1fr/ repeat(2, 1fr);
+    grid-template: 1fr / repeat(2, 1fr);
     width: 100%;
     height: 100%;
     gap: 30px;
+    align-items: center;
 }
 
 .countries__cards {
     display: grid;
-    grid-template: repeat(2, 1fr)/ repeat(2, 1fr);
+    grid-template: repeat(2, 1fr) / repeat(2, 1fr);
     width: 100%;
     height: 100%;
     padding: 20px;
@@ -29,7 +30,6 @@
     height: 100%;
     padding: 10px;
     gap: 10px;
-    
 }
 
 .countries__card-numbers {
@@ -44,6 +44,30 @@
 }
 
 .countries__image {
-    width: 400px;
-    height: 300px;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.countries__image img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 900px){
+    .countries__container{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px){
+    .countries__cards{
+        grid-template-columns: 1fr; /* um embaixo do outro */
+    }
+
+    .countries__card{
+        flex-direction: column; /* números em cima e texto embaixo */
+    }
 }

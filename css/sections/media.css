@@ -1,6 +1,5 @@
 @media (max-width: 657px) {
 
-
     .header {
         height: 100px;
     }
@@ -45,12 +44,18 @@
     }
 
     .features{
-        bottom: -200px;
+        bottom: -430px;
     }
 
     .why__us{
-        padding-top: 225px;
+        padding-top: 475px;
     }
+
+    .about{
+        padding: 25px;
+        margin-top: 50px;
+    }
+
     .features__list {
         flex-wrap: wrap;
         height: 100%;
@@ -71,6 +76,14 @@
     .services__main p {
         width: 100%;
     }
+    .countries__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+    }
+    
 }
 
 /* 658px até 920px */
@@ -126,8 +139,12 @@
     .services__container {
         grid-template: repeat(3, 1fr)/ repeat(2, 1fr);
     }
+    .countries__container {
+        grid-template: repeat(1, 2fr)/ repeat(1, 2fr);
+    }
+    .rodape__container {
+        grid-template-columns: 13fr 1fr;
+    }
 
 
 }
-
-
